@@ -106,7 +106,7 @@ $ cat /etc/os-release
 ```
 
 ```
-DAILY    → CachyOS + bspwm
+DAILY    → Arch + sway
 LABWORK  → Kali Linux + i3wm
 WEEKEND  → Arch · Gentoo · NixOS  (when I want to suffer productively)
 PARANOID MODE  → TailsOS (to become invisible)
