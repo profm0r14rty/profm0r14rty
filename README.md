@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.jpg" alt="Two hands reaching toward each other, rendered in ASCII" width="100%">
+  <img src="./banner.jpg" alt="Two hands reaching toward each other, rendered in ASCII" width="100%">
 </p>
 
 <p align="center"><sub>forensic science &nbsp;·&nbsp; offensive security &nbsp;·&nbsp; systems</sub></p>
